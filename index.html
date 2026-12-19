@@ -159,24 +159,6 @@
   @media (max-width: 700px) { .offre-comparatif { font-size: 0.8rem; } .offre-comparatif th, .offre-comparatif td { padding: 0.6rem 0.7rem; } }
 
   /* MODALE RÉSERVATION D'APPEL */
-  #booking-overlay { display: none; position: fixed; inset: 0; background: rgba(44,26,16,0.55); z-index: 1000; align-items: center; justify-content: center; padding: 1.5rem; }
-  #booking-overlay.show { display: flex; }
-  .booking-modal { background: var(--off-white); max-width: 480px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 2.5rem 2rem; position: relative; border-radius: 4px; }
-  .booking-close { position: absolute; top: 1rem; right: 1.25rem; background: none; border: none; font-size: 1.4rem; color: var(--gray-warm); cursor: pointer; line-height: 1; padding: 0.25rem; }
-  .booking-close:hover { color: var(--rust); }
-  .booking-modal h3 { font-family: 'Playfair Display', serif; color: var(--rust); font-size: 1.4rem; margin: 0 0 0.4rem; }
-  .booking-modal .booking-sub { font-size: 0.9rem; color: var(--gray-warm); margin: 0 0 1.5rem; }
-  .booking-field { margin-bottom: 1rem; }
-  .booking-field label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--brown); margin-bottom: 0.35rem; }
-  .booking-field input, .booking-field textarea { width: 100%; border: 1.5px solid var(--rust-light); border-radius: 3px; padding: 0.7rem 0.85rem; font-family: 'Lato', sans-serif; font-size: 0.92rem; color: var(--brown); background: var(--off-white); }
-  .booking-field input:focus, .booking-field textarea:focus { outline: none; border-color: var(--amber); }
-  .booking-field textarea { resize: vertical; min-height: 70px; }
-  #booking-form .btn-primary { width: 100%; border: none; cursor: pointer; font-family: 'Lato', sans-serif; margin-top: 0.5rem; }
-  #booking-form .btn-primary:disabled { opacity: 0.6; cursor: wait; }
-  .booking-error { color: var(--rust); font-size: 0.82rem; margin-top: 0.75rem; display: none; }
-  .booking-success { text-align: center; padding: 1rem 0; }
-  .booking-success h3 { margin-bottom: 0.75rem; }
-  .booking-success p { color: var(--brown); opacity: 0.85; font-size: 0.95rem; line-height: 1.7; }
 
   /* TÉMOIGNAGES VIDÉOS — façades légères + lecteur en modale */
   #temoignages { background: var(--beige); padding: 6rem 4rem; }
@@ -309,47 +291,47 @@
   .hero-ctas    { animation: fadeUp 0.7s 0.3s ease both; }
   .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .reveal.visible { opacity: 1; transform: none; }
+  /* NOUVELLE GAMME (déc. 2026) */
+  .niveaux-grid.niveaux-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1100px; align-items: start; }
+  .niveaux-3 .niveau-includes { flex: none; }
+  #offre .section-tag { color: var(--amber); }
+  .niveau-card.featured::before { content: 'Mon accompagnement phare'; }
+  .niveau-card [hidden] { display: none !important; }
+  .niveau-label { font-family: 'Lato', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .niveau-accroche { font-size: 1rem; line-height: 1.55; margin: 0; }
+  .niveau-prix-lancement { font-size: 1.5rem; line-height: 1.2; }
+  .niveau-prix-note { font-size: 0.82rem; color: var(--gray-warm); margin-top: 0.4rem; line-height: 1.5; }
+  .niveau-includes li span { flex: 1; }
+  .niveau-concret { font-size: 0.85rem; color: var(--brown); opacity: 0.85; line-height: 1.6; background: rgba(232,213,204,0.35); padding: 0.85rem 1rem; border-radius: 4px; }
+  .niveau-card.featured .niveau-concret { background: var(--beige); }
+  .niveau-cta { width: 100%; }
+  .niveau-cta-2 { margin-top: 0.6rem; padding: 0.7rem 1rem; }
+  .niveau-question { font-size: 0.82rem; color: var(--gray-warm); text-align: center; margin-top: -0.5rem; }
+  .niveau-question a, .offre-options-lien a { color: var(--rust); text-decoration: underline; }
+  .offre-gain { max-width: 760px; margin: 0 auto 3.5rem; background: var(--beige); border-left: 3px solid var(--amber); padding: 1.5rem 2rem; }
+  .offre-gain-titre { font-family: 'Playfair Display', serif; color: var(--rust); font-size: 1.1rem; margin-bottom: 0.6rem; }
+  .offre-gain ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 1.5rem; }
+  .offre-gain li { font-size: 0.92rem; display: flex; gap: 0.5rem; }
+  .offre-gain li::before { content: '✓'; color: var(--amber); font-weight: 900; }
+  .offre-soustitre { font-family: 'Playfair Display', serif; font-size: clamp(1.4rem, 2.4vw, 1.9rem); color: var(--rust); text-align: center; margin: 0 0 2.25rem; }
+  .offre-options { max-width: 860px; margin: 3.5rem auto; border: 1.5px dashed var(--rust-mid); padding: 2rem 2.25rem; text-align: center; }
+  .offre-options-tag { font-family: 'Dancing Script', cursive; font-size: 1.1rem; color: var(--amber); }
+  .offre-options h3 { font-family: 'Playfair Display', serif; color: var(--rust); font-size: 1.3rem; margin: 0.3rem 0 0.8rem; }
+  .offre-options p { font-size: 0.93rem; opacity: 0.88; line-height: 1.7; }
+  .offre-options-prix { list-style: none; margin: 1.1rem 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 1.25rem; }
+  .offre-options-prix li { background: var(--beige); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.88rem; }
+  .offre-comparatif-wrap { overflow-x: auto; max-width: 1000px; margin: 0 auto; }
+  .offre-comparatif { max-width: none; margin: 0; min-width: 640px; }
+  .offre-comparatif td:first-child { white-space: normal; width: 18%; }
+  .offre-hesite { max-width: 680px; margin: 4rem auto 0; text-align: center; }
+  .offre-hesite h3 { font-family: 'Playfair Display', serif; color: var(--rust); font-size: 1.5rem; margin-bottom: 0.8rem; }
+  .offre-hesite p { opacity: 0.85; margin-bottom: 1.5rem; }
+  .offre-hesite-fin { font-family: 'Playfair Display', serif; font-style: italic; color: var(--rust); margin-top: 1.5rem; opacity: 1 !important; }
+  @media (max-width: 1000px) { .niveaux-grid.niveaux-3 { grid-template-columns: 1fr; max-width: 520px; } .niveau-card.featured { margin-top: 1rem; } }
+  @media (max-width: 640px) { .offre-gain ul { grid-template-columns: 1fr; } .offre-gain, .offre-options { padding: 1.25rem; } }
 </style>
 </head>
 <body>
-
-
-<!-- ── MODALE RÉSERVATION D'APPEL ── -->
-<div id="booking-overlay" onclick="if(event.target===this)closeBookingModal()">
-  <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
-    <button type="button" class="booking-close" onclick="closeBookingModal()" aria-label="Fermer">✕</button>
-    <div id="booking-content">
-      <h3 id="booking-title">Réserver ton appel de 15 min</h3>
-      <p class="booking-sub" id="booking-formule-sub">Formule Intensive</p>
-      <form id="booking-form" onsubmit="submitBooking(event)">
-        <input type="hidden" name="Formule" id="booking-formule-field" value="">
-        <input type="hidden" name="_subject" id="booking-subject-field" value="">
-        <div class="booking-field">
-          <label for="booking-prenom">Prénom</label>
-          <input type="text" id="booking-prenom" name="Prénom" required>
-        </div>
-        <div class="booking-field">
-          <label for="booking-nom">Nom</label>
-          <input type="text" id="booking-nom" name="Nom" required>
-        </div>
-        <div class="booking-field">
-          <label for="booking-tel">Téléphone</label>
-          <input type="tel" id="booking-tel" name="Téléphone" required>
-        </div>
-        <div class="booking-field">
-          <label for="booking-email">Email</label>
-          <input type="email" id="booking-email" name="_replyto" required>
-        </div>
-        <div class="booking-field">
-          <label for="booking-dispo">Tes disponibilités (jours / horaires)</label>
-          <textarea id="booking-dispo" name="Disponibilités" placeholder="Ex : en semaine après 18h, ou le week-end" required></textarea>
-        </div>
-        <button type="submit" class="btn-primary" id="booking-submit-btn">Envoyer ma demande</button>
-        <p class="booking-error" id="booking-error">Un souci a empêché l'envoi. Tu peux réessayer, ou nous écrire directement à <a href="mailto:cavalieres.intuitives@gmail.com" style="color:var(--rust);">cavalieres.intuitives@gmail.com</a>.</p>
-      </form>
-    </div>
-  </div>
-</div>
 
 
 <!-- ── NAVIGATION ── -->
@@ -361,7 +343,7 @@
   <ul class="nav-links">
     <li><a href="#pour-toi">Pour toi si…</a></li>
     <li><a href="#methode">Mon parcours</a></li>
-    <li><a href="#offre">Mission Connexion</a></li>
+    <li><a href="#offre">Accompagnements</a></li>
     <li><a href="#apropos">Géraldine</a></li>
     <li><a href="/blog/">Blog</a></li>
     <li><a href="/ressources-offertes/">Ressources offertes</a></li>
@@ -381,7 +363,7 @@
     <p class="hero-sub">Quelque chose a changé. Pas ton amour pour lui — ça, il est intact. C'est toi qui n'es plus tout à fait là. Robert a pris ta place. Ce petite voix qui prédit le pire avant même que tu aies sellé. On va s'en occuper.</p>
     <div class="hero-ctas">
       <a href="/test/" class="btn-primary">→ Faire le test des 4 clés</a>
-      <a href="#offre" class="btn-secondary">Découvrir Mission Connexion</a>
+      <a href="#offre" class="btn-secondary">Découvrir mes accompagnements</a>
     </div>
   </div>
   <div class="hero-visual">
@@ -513,62 +495,144 @@
 <!-- ── OFFRE — 2 FORMULES ── -->
 <section id="offre">
   <div class="section-inner">
-    <span class="section-tag">L'accompagnement</span>
-    <h2 class="section-title reveal">Coaching à distance : calmer Robert, à ton rythme</h2>
-    <p class="offre-intro reveal">La peur est mentale. Sa régulation est physique. Deux formules, un même travail de fond — porté par le collectif dans les deux cas.</p>
-    <div class="niveaux-grid">
+    <span class="section-tag">Mes accompagnements</span>
+    <h2 class="section-title reveal">Ne plus subir ta peur. Redevenir celle que ton cheval choisit de suivre.</h2>
+    <p class="offre-intro reveal">Sans forcer, sans renier ta sensibilité, sans attendre d'être «&nbsp;prête&nbsp;». Trois chemins y mènent&nbsp;: choisis celui qui te ressemble aujourd'hui. Tu pourras toujours en changer demain.</p>
 
-      <!-- FORMULE INTENSIVE -->
+    <div class="offre-gain reveal">
+      <p class="offre-gain-titre">Ce que tu vas gagner, quel que soit le chemin&nbsp;:</p>
+      <ul>
+        <li>Lire les signaux de ton cheval au lieu de les redouter.</li>
+        <li>Savoir quoi faire, concrètement, quand Robert se pointe.</li>
+        <li>Construire des séances qui ont du sens, pour lui et pour toi.</li>
+        <li>Garder ton calme quand l'émotion monte, et le transmettre à ton cheval.</li>
+      </ul>
+    </div>
+
+    <h3 class="offre-soustitre reveal">Trois chemins, une même direction</h3>
+
+    <div class="niveaux-grid niveaux-3">
+
+      <!-- ROBERT RETOURNE À L'ÉCOLE -->
       <div class="niveau-card reveal">
-        <div class="niveau-label">4 semaines</div>
-        <h3>Intensive</h3>
-        <p class="niveau-accroche">Robert s'emballe vite. On le calme vite.</p>
-        <div class="niveau-prix">597 €<span> · forfait 4 séances</span></div>
+        <div class="niveau-label">Abonnement mensuel</div>
+        <h3>Robert retourne à l'école</h3>
+        <p class="niveau-accroche">Un an pour apprendre à Robert à faire la différence entre un vrai danger et une vieille alerte. Un pas par mois, et moi à tes côtés à chaque étape.</p>
+
+        <div class="robert-avant">
+          <div class="niveau-prix niveau-prix-lancement">Lancement le 13&nbsp;janvier</div>
+          <p class="niveau-prix-note">Le prix et les conditions de lancement seront dévoilés pendant la masterclass gratuite du mercredi 13&nbsp;janvier, à 20&nbsp;h&nbsp;30.</p>
+        </div>
+        <div class="robert-apres" hidden>
+          <div class="niveau-prix">29&nbsp;€<span> / mois, sans engagement</span></div>
+          <p class="niveau-prix-note">Ou 290&nbsp;€ à l'année&nbsp;: 2&nbsp;mois offerts.</p>
+        </div>
+
         <ul class="niveau-includes">
-          <li>4 séances en direct avec Pivo</li>
-          <li>Accès au coaching collectif</li>
-          <li>Analyses vidéo</li>
-          <li>Accès au groupe WhatsApp</li>
-          <li>Accès à l'application Mission Connexion</li>
+          <li><span><strong>Chaque mois, une étape du chemin</strong>&nbsp;: une seule idée forte, à vivre avec ton cheval avant de passer à la suivante.</span></li>
+          <li><span><strong>Deux exercices avec ton cheval</strong>, pour passer de «&nbsp;je comprends&nbsp;» à «&nbsp;je le fais&nbsp;».</span></li>
+          <li><span><strong>Chaque mois, un live avec moi</strong>&nbsp;: tes questions, quelques-unes de vos vidéos commentées, ce qui a bougé et ce qui coince encore.</span></li>
+          <li><span><strong>Une promo de cavalières qui avancent au même rythme que toi.</strong></span></li>
         </ul>
-        <p class="niveau-pour">Pour qui : un déclic rapide à provoquer — un concours, un voyage, une reprise après un coup dur, un cheval qui vient de changer.</p>
-        <button type="button" class="btn-primary niveau-cta" onclick="openBookingModal('Intensive')">→ Réserver un appel de 15 min</button>
-        <p style="font-size:0.78rem;color:var(--gray-warm);text-align:center;">Un appel Zoom de 15 min, gratuit et sans engagement, pour cadrer ton objectif. Puis on démarre. Paiement en 4 fois disponible (PayPal).</p>
+        <p class="niveau-concret">Concrètement, chaque mois&nbsp;: un carnet illustré et sa vidéo, 2&nbsp;exercices à faire avec ton cheval, un live avec moi, et la communauté WhatsApp de ta promo.</p>
+        <p class="niveau-pour"><strong>Pour toi si</strong> tu veux avancer pas à pas, à ton rythme, avec mon soutien chaque mois et une promo qui avance avec toi.</p>
+
+        <div class="robert-avant">
+          <a href="/masterclass/" class="btn-primary niveau-cta">→ Je réserve ma place à la masterclass</a>
+        </div>
+        <div class="robert-apres" hidden>
+          <a href="https://buy.stripe.com/4gM14m4Rn3do6V8c7W8Vi0d" class="btn-primary niveau-cta">→ Je m'abonne (29&nbsp;€/mois)</a>
+          <a href="https://buy.stripe.com/fZudR82Jf7tEcfsgoc8Vi0c" class="btn-secondary niveau-cta niveau-cta-2">Je prends l'année (290&nbsp;€)</a>
+        </div>
       </div>
 
-      <!-- FORMULE ANCRAGE -->
-      <div class="niveau-card reveal">
-        <div class="niveau-label">12 semaines</div>
-        <h3>Ancrage</h3>
-        <p class="niveau-accroche">Calmer Robert une fois ne suffit pas. On l'ancre pour de bon.</p>
-        <div class="niveau-prix">1 200 €<span> · 12 semaines</span></div>
+      <!-- MISSION CONNEXION -->
+      <div class="niveau-card featured reveal">
+        <div class="niveau-label">Accompagnement de près</div>
+        <h3>Mission Connexion</h3>
+        <p class="niveau-accroche">Ta feuille de route pour redevenir le repère de ton cheval, avec mon regard sur chacune de tes séances, et entourée de cavalières qui vivent la même chose que toi.</p>
+        <div class="niveau-prix">180&nbsp;€<span> / mois</span></div>
+        <p class="niveau-prix-note">Engagement de 3&nbsp;mois. Ensuite, tu continues au même prix aussi longtemps que tu le souhaites.</p>
         <ul class="niveau-includes">
-          <li>4 séances de coaching individuel</li>
-          <li>Accès au coaching collectif</li>
-          <li>2 séances d'analyse vidéo par semaine</li>
-          <li>Accès à l'application Mission Connexion</li>
+          <li><span>Ta première séance individuelle offerte, avec l'analyse de ton questionnaire d'entrée</span></li>
+          <li><span>2 séances d'analyse vidéo par semaine&nbsp;: tu filmes, je te montre ce que ton cheval te dit</span></li>
+          <li><span>Les coachings collectifs en visio</span></li>
+          <li><span>L'application&nbsp;: tout le parcours, les exercices et les replays</span></li>
         </ul>
-        <p class="niveau-pour">Pour qui : que le changement tienne — de nouveaux automatismes installés dans la durée, portés par le collectif entre les séances. Souvent la suite naturelle après l'Intensive.</p>
-        <button type="button" class="btn-primary niveau-cta" onclick="openBookingModal('Ancrage')">→ Réserver un appel de 15 min</button>
-        <p style="font-size:0.78rem;color:var(--gray-warm);text-align:center;">Appel de 15 min gratuit et sans engagement. Sur proposition de Géraldine, accès limité.</p>
+        <p class="niveau-concret"><strong>Tu n'avances plus seule&nbsp;:</strong> tu rejoins une communauté de cavalières qui te comprennent sans que tu aies à te justifier. Ici, ta peur n'est ni une faiblesse ni un sujet tabou&nbsp;: chacune la connaît. Ce que tu n'oses pas dire à l'écurie, tu peux enfin le dire ici.</p>
+        <p class="niveau-pour"><strong>Pour toi si</strong> tu veux un vrai suivi, voir tes progrès, et ne plus avancer seule.</p>
+        <a href="https://buy.stripe.com/dRm8wOfw1eW66V85Jy8Vi0e" class="btn-primary niveau-cta">→ Je rejoins Mission Connexion</a>
+        <p class="niveau-question">Une question avant de te lancer&nbsp;? <a href="https://m.me/geraldineferonequicoach" target="_blank" rel="noopener">Écris-moi sur Messenger</a>.</p>
+      </div>
+
+      <!-- SÉANCE INDIVIDUELLE -->
+      <div class="niveau-card reveal">
+        <div class="niveau-label">Sans abonnement</div>
+        <h3>Séance individuelle</h3>
+        <p class="niveau-accroche">Débloquer une situation précise, maintenant, avec un regard expert.</p>
+        <div class="niveau-prix">95&nbsp;€<span> la séance</span></div>
+        <p class="niveau-prix-note">Sans engagement.</p>
+        <ul class="niveau-includes">
+          <li><span>Analyse de ta vidéo en replay</span></li>
+          <li><span>Ou coaching en direct avec ton Pivo</span></li>
+        </ul>
+        <p class="niveau-concret"><strong>Bonus&nbsp;:</strong> si tu rejoins ensuite Mission Connexion, une séance individuelle supplémentaire t'est offerte.</p>
+        <p class="niveau-pour"><strong>Pour toi si</strong> tu as une question précise ou un blocage du moment.</p>
+        <a href="https://buy.stripe.com/4gM14mbfLeW67Zc2xm8Vi0f" class="btn-primary niveau-cta">→ Je réserve ma séance</a>
       </div>
 
     </div>
 
-    <p class="offre-liaison reveal">Même objectif, deux rythmes — et dans les deux cas, tu n'es jamais seule avec Robert.</p>
+    <!-- OPTIONS CLIENTES -->
+    <div class="offre-options reveal">
+      <span class="offre-options-tag">En option, pour mes clientes</span>
+      <h3>Un coup de pouce individuel, quand tu en sens le besoin</h3>
+      <p>Tu es abonnée à Robert retourne à l'école ou membre de Mission Connexion&nbsp;? Tu peux ajouter des séances individuelles quand tu le souhaites, en analyse vidéo ou en direct avec ton Pivo. Pas d'obligation&nbsp;: tu les prends au moment où elles te servent vraiment.</p>
+      <ul class="offre-options-prix">
+        <li><strong>Séance à l'unité&nbsp;:</strong> 65&nbsp;€ (au lieu de 95&nbsp;€)</li>
+        <li><strong>Pack de 5 séances&nbsp;:</strong> 285&nbsp;€, soit 57&nbsp;€ la séance, à utiliser dans les 6&nbsp;mois</li>
+      </ul>
+      <p class="offre-options-lien">Déjà cliente&nbsp;? <a href="https://m.me/geraldineferonequicoach" target="_blank" rel="noopener">Demande-moi le lien sur Messenger</a>.</p>
+    </div>
 
-    <table class="offre-comparatif reveal">
+    <!-- EN UN COUP D'ŒIL -->
+    <h3 class="offre-soustitre reveal">En un coup d'œil</h3>
+    <div class="offre-comparatif-wrap reveal">
+    <table class="offre-comparatif">
       <thead>
-        <tr><th></th><th>Intensive</th><th>Ancrage</th></tr>
+        <tr><th></th><th>Robert retourne à l'école</th><th>Mission Connexion</th><th>Séance individuelle</th></tr>
       </thead>
       <tbody>
-        <tr><td>Durée</td><td>4 semaines</td><td>12 semaines</td></tr>
-        <tr><td>Promesse</td><td>Calmer Robert vite</td><td>Calmer Robert durablement</td></tr>
-        <tr><td>Pour qui</td><td>Un déclic rapide à provoquer : échéance proche, reprise après un coup dur, cheval qui vient de changer</td><td>Que le changement tienne : nouveaux automatismes installés dans la durée, portée par le collectif entre les séances</td></tr>
+        <tr><td>Ce qui change pour toi</td><td>Tu comprends ta peur et tu lui apprends à se mettre à jour</td><td>Tu redeviens le repère de ton cheval, avec un suivi régulier</td><td>Tu débloques une situation précise</td></tr>
+        <tr><td>Prix</td><td><span class="robert-avant">Dévoilé le 13&nbsp;janvier</span><span class="robert-apres" hidden>29&nbsp;€/mois ou 290&nbsp;€/an</span></td><td>180&nbsp;€/mois</td><td>95&nbsp;€</td></tr>
+        <tr><td>Engagement</td><td>Aucun (sauf formule annuelle)</td><td>3&nbsp;mois, puis au mois si tu le souhaites, au même prix</td><td>Aucun</td></tr>
+        <tr><td>Comment je t'accompagne</td><td>Une étape par mois + un live avec moi + ta promo</td><td>Communauté privée + application + coachings collectifs + 2&nbsp;analyses vidéo/semaine + 1<sup>re</sup> séance individuelle offerte</td><td>Vidéo en replay ou Pivo en direct</td></tr>
+        <tr><td>Séances en plus</td><td>65&nbsp;€ ou pack de 5 à 285&nbsp;€</td><td>65&nbsp;€ ou pack de 5 à 285&nbsp;€</td><td>95&nbsp;€</td></tr>
       </tbody>
     </table>
+    </div>
+
+    <!-- TU HÉSITES -->
+    <div class="offre-hesite reveal">
+      <h3>Tu ne sais pas par où commencer&nbsp;?</h3>
+      <p>C'est normal&nbsp;: quand on a peur, choisir fait peur aussi. Fais le test des 4 clés. En 5&nbsp;minutes, tu sauras où tu en es et quel chemin te correspond. Sans pression, et sans appel de vente.</p>
+      <a href="/test/" class="btn-primary">→ Faire le test gratuit</a>
+      <p class="offre-hesite-fin">Ton cheval n'attend pas une cavalière parfaite. Il attend une cavalière présente. On commence quand tu veux.</p>
+    </div>
   </div>
 </section>
+
+<script>
+/* Carte Robert : avant le lancement, renvoi vers la masterclass ; après, prix et boutons d'achat.
+   Bascule le 14 janvier 2027 à minuit (heure de Paris). Aperçu : ajouter ?apres=1 à l'adresse. */
+(function(){
+  var lance = Date.now() >= Date.parse("2027-01-14T00:00:00+01:00") || /[?&]apres=1/.test(location.search);
+  if (!lance) return;
+  document.querySelectorAll('.robert-avant').forEach(function(el){ el.hidden = true; });
+  document.querySelectorAll('.robert-apres').forEach(function(el){ el.hidden = false; });
+})();
+</script>
+
 
 <!-- ── TÉMOIGNAGES VIDÉOS ── -->
 <!-- Ajouter un témoignage : copier un bloc <button>, changer data-video (ID YouTube), le prénom et le titre.
@@ -660,10 +724,10 @@
   <div class="section-inner">
     <span class="section-tag">Et maintenant ?</span>
     <h2 class="section-title reveal">Par où commencer</h2>
-    <p class="section-sub reveal">Fais le test des 4 clés en 5 minutes et reçois ton carnet de défi de 7 jours. Ou parlons-en de vive voix, 15 minutes, gratuitement et sans engagement.</p>
+    <p class="section-sub reveal">Fais le test des 4 clés en 5 minutes et reçois ton carnet de défi de 7 jours. Ou découvre les trois chemins pour avancer avec moi.</p>
     <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;" class="reveal">
       <a href="/test/" class="btn-primary" style="font-size:1rem;padding:1rem 2.5rem;">→ Faire le test</a>
-      <a href="#offre" class="btn-secondary" style="font-size:1rem;padding:1rem 2.5rem;color:var(--off-white);border-color:rgba(253,250,247,0.5);">Réserver un appel gratuit</a>
+      <a href="#offre" class="btn-secondary" style="font-size:1rem;padding:1rem 2.5rem;color:var(--off-white);border-color:rgba(253,250,247,0.5);">Voir les accompagnements</a>
     </div>
     <div class="cercle-lead reveal">
       <p class="ou-fb">Envie de commencer tout de suite ? Accède à la <a href="https://www.youtube.com/playlist?list=PL8xOk5pwxOsE3cDxtJEYeCR47wVhXR_fe" target="_blank">formation offerte sur YouTube</a></p>
@@ -687,7 +751,7 @@
       <li><a href="#pour-toi">Pour toi si…</a></li>
       <li><a href="#methode">Mon parcours</a></li>
       <li><a href="#test-4-cles">Le test des 4 clés</a></li>
-      <li><a href="#offre">Mission Connexion</a></li>
+      <li><a href="#offre">Accompagnements</a></li>
       <li><a href="#temoignages">Témoignages</a></li>
       <li><a href="#apropos">Géraldine</a></li>
       <li><a href="/peur-a-cheval/">Peur à cheval</a></li>
@@ -722,58 +786,6 @@
   reveals.forEach(el => observer.observe(el));
 </script>
 
-<script>
-  // ── MODALE RÉSERVATION D'APPEL ──
-  // ⚠️ Jean-Luc : remplacer FORMSPREE_FORM_ID par l'identifiant réel une fois le compte Formspree créé (formspree.io → New Form).
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xvkoozza';
-
-  window.openBookingModal = function(formule){
-    document.getElementById('booking-formule-field').value = formule;
-    document.getElementById('booking-subject-field').value = 'Demande d\'appel — Formule ' + formule;
-    document.getElementById('booking-formule-sub').textContent = 'Formule ' + formule + ', appel gratuit et sans engagement';
-    document.getElementById('booking-title').textContent = 'Réserver ton appel de 15 min';
-    document.getElementById('booking-overlay').classList.add('show');
-    document.body.style.overflow = 'hidden';
-  };
-
-  window.closeBookingModal = function(){
-    document.getElementById('booking-overlay').classList.remove('show');
-    document.body.style.overflow = '';
-  };
-
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape') closeBookingModal();
-  });
-
-  window.submitBooking = async function(e){
-    e.preventDefault();
-    const form = document.getElementById('booking-form');
-    const btn = document.getElementById('booking-submit-btn');
-    const errorBox = document.getElementById('booking-error');
-    errorBox.style.display = 'none';
-    btn.disabled = true;
-    btn.textContent = 'Envoi en cours…';
-    try{
-      const res = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: new FormData(form)
-      });
-      if(res.ok){
-        const formule = document.getElementById('booking-formule-field').value;
-        document.getElementById('booking-content').innerHTML =
-          '<div class="booking-success"><h3>C\'est envoyé ✓</h3>' +
-          '<p>Merci ! Ta demande pour la formule ' + formule + ' est bien reçue. Géraldine te recontacte très vite pour caler ton appel de 15 min.</p></div>';
-      } else {
-        throw new Error('Formspree error');
-      }
-    } catch(err){
-      btn.disabled = false;
-      btn.textContent = 'Envoyer ma demande';
-      errorBox.style.display = 'block';
-    }
-  };
-</script>
 <script>
 document.querySelectorAll('.histoire-etape details').forEach(function(d){
   d.addEventListener('toggle',function(){ d.querySelector('summary').textContent = d.open ? 'Refermer' : 'Lire la suite'; });
