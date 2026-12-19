@@ -24,6 +24,8 @@ a.bouton{display:inline-block;background:#A8553A;color:#fff;text-decoration:none
 <script>
 /* Adresse du formulaire de la liste d’attente Brevo. Si le lien du formulaire change, le remplacer ici ET dans le bouton plus bas. */
 var FORMULAIRE = "https://642ff660.sibforms.com/serve/MUIFAM9nEYjOXzqwgNKGiW-dZrWHbfd872TvRQgeyWHkg1UBmFcH66S5WfE_sMcgLFIjwjP14pg_qJuGA_zKJnbZKiCPbgF0dFYpYPYybO-0knSepmpMxKhIMO-DtqGZu_LZk964sI5qgzXpzmUlnt9c6Sc5x-h8cM4H8iyVQTPEzdrCwm57H_WTV8FV2Y5kBQ6zL9huwEOYZB_IuA==";
+/* À partir du 31 décembre 2026 à 15 h (envoi de l'invitation), la liste d'attente est close : on envoie directement vers l'inscription à la masterclass. */
+if (Date.now() >= Date.parse("2026-12-31T15:00:00+01:00")) { FORMULAIRE = "/masterclass/"; }
 window.location.replace(FORMULAIRE);
 </script>
 </head>
@@ -33,5 +35,6 @@ window.location.replace(FORMULAIRE);
 <p>Tu vas être redirigée vers le formulaire de la liste d’attente.<br>Si rien ne se passe, clique ici :</p>
 <a class="bouton" id="lien" href="https://642ff660.sibforms.com/serve/MUIFAM9nEYjOXzqwgNKGiW-dZrWHbfd872TvRQgeyWHkg1UBmFcH66S5WfE_sMcgLFIjwjP14pg_qJuGA_zKJnbZKiCPbgF0dFYpYPYybO-0knSepmpMxKhIMO-DtqGZu_LZk964sI5qgzXpzmUlnt9c6Sc5x-h8cM4H8iyVQTPEzdrCwm57H_WTV8FV2Y5kBQ6zL9huwEOYZB_IuA==">Je veux être prévenue</a>
 </main>
+<script>document.getElementById("lien").href = FORMULAIRE;</script>
 </body>
 </html>
